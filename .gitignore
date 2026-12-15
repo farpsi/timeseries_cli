@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+data/app.log
+data/output.json
+htmlcov/
+.coverage
+.pytest_cache/
