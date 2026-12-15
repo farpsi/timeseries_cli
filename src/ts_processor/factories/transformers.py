@@ -13,16 +13,21 @@ def make_time_window_filter(start: str, end: str) -> Callable[[list[dict]], list
         return [p for p in data if start <= p["timestamp"] <= end]
     return _filter
 
-def make_moving_average(window: int) -> Callable[[list[dict]], list[dict]]:
-    """ Скользщее среднее по температуре"""
-    def _transform(data: list[dict]) -> list[dict]:
+def make_moving_average(window: int):
+    if window <= 0:
+        raise ValueError("window must be positive")
+
+    def _transform(data):
         result = []
-        for i in range(len(data)):
-            lo = max(0, i- window+1)
-            chunk = data[lo:i +1]
-            avg = sum(p["temperature"] for p in chunk) / len(chunk)
-            result.append({**data[i], "temperature": round(avg,2)})
+        running = 0.0
+        for i, point in enumerate(data):
+            running += point["temperature"]
+            if i >= window:
+                running -= data[i - window]["temperature"]
+            count = min(i + 1, window)
+            result.append({**point, "temperature": round(running / count, 2)})
         return result
+
     return _transform
 
 def make_unit_converter(to_unit: str = "fahrenheit") -> Callable[[list[dict]], list[dict]]:

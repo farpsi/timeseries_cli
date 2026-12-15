@@ -26,3 +26,75 @@
 2026-12-12 19:44:04,278 [DEBUG] ts_processor: mean вернул -6.236
 2026-12-12 19:44:04,278 [DEBUG] ts_processor: Шаг конвейера: _transform
 2026-12-12 19:44:04,279 [INFO] ts_processor: Результат записан в data\output.json
+2026-12-15 16:04:08,658 [DEBUG] ts_processor: Вызов min(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x00000250CFE09E80>,), kwargs={})
+2026-12-15 16:04:08,659 [DEBUG] ts_processor: min вернул -20.0
+2026-12-15 16:04:08,660 [DEBUG] ts_processor: Вызов max(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x00000250CFE09E80>,), kwargs={})
+2026-12-15 16:04:08,660 [DEBUG] ts_processor: max вернул 14.22
+2026-12-15 16:04:08,660 [DEBUG] ts_processor: Вызов mean(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x00000250CFE09E80>,), kwargs={})
+2026-12-15 16:04:08,660 [DEBUG] ts_processor: mean вернул -6.236
+2026-12-15 16:04:08,661 [DEBUG] ts_processor: Шаг конвейера: _transform
+2026-12-15 16:04:08,662 [INFO] ts_processor: Результат записан в data\output.json
+2026-12-15 16:06:42,331 [DEBUG] ts_processor: Вызов min(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x0000014227649E80>,), kwargs={})
+2026-12-15 16:06:42,332 [DEBUG] ts_processor: min вернул -20.0
+2026-12-15 16:06:42,332 [DEBUG] ts_processor: Вызов max(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x0000014227649E80>,), kwargs={})
+2026-12-15 16:06:42,332 [DEBUG] ts_processor: max вернул 14.22
+2026-12-15 16:06:42,332 [DEBUG] ts_processor: Вызов mean(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x0000014227649E80>,), kwargs={})
+2026-12-15 16:06:42,332 [DEBUG] ts_processor: mean вернул -6.236
+2026-12-15 16:06:42,332 [DEBUG] ts_processor: Шаг конвейера: _transform
+2026-12-15 16:06:42,333 [INFO] ts_processor: Результат записан в data\output.json
+2026-12-15 16:09:39,959 [DEBUG] ts_processor: Вызов min(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x000001EB1E169FD0>,), kwargs={})
+2026-12-15 16:09:39,960 [DEBUG] ts_processor: min вернул -20.0
+2026-12-15 16:09:39,960 [DEBUG] ts_processor: Вызов max(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x000001EB1E169FD0>,), kwargs={})
+2026-12-15 16:09:39,961 [DEBUG] ts_processor: max вернул 14.22
+2026-12-15 16:09:39,961 [DEBUG] ts_processor: Вызов mean(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x000001EB1E169FD0>,), kwargs={})
+2026-12-15 16:09:39,961 [DEBUG] ts_processor: mean вернул -6.236
+2026-12-15 16:09:39,962 [INFO] ts_processor: Результат записан в data\out_stats.json
+2026-12-15 16:17:20,305 [DEBUG] ts_processor: Вызов min(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x0000027C50259E80>,), kwargs={})
+2026-12-15 16:17:20,309 [DEBUG] ts_processor: min вернул -24.99
+2026-12-15 16:17:20,309 [DEBUG] ts_processor: Вызов max(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x0000027C50259E80>,), kwargs={})
+2026-12-15 16:17:20,312 [DEBUG] ts_processor: max вернул 25.0
+2026-12-15 16:17:20,312 [DEBUG] ts_processor: Вызов mean(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x0000027C50259E80>,), kwargs={})
+2026-12-15 16:17:20,315 [DEBUG] ts_processor: mean вернул -0.006525000000000001
+2026-12-15 16:17:20,316 [INFO] ts_processor: Результат записан в data\out_stats.json
+2026-12-15 16:18:24,577 [DEBUG] ts_processor: Вызов min(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x0000025C597D9E80>,), kwargs={})
+2026-12-15 16:18:24,581 [DEBUG] ts_processor: min вернул -24.99
+2026-12-15 16:18:24,581 [DEBUG] ts_processor: Вызов max(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x0000025C597D9E80>,), kwargs={})
+2026-12-15 16:18:24,584 [DEBUG] ts_processor: max вернул 25.0
+2026-12-15 16:18:24,585 [DEBUG] ts_processor: Вызов mean(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x0000025C597D9E80>,), kwargs={})
+2026-12-15 16:18:24,587 [DEBUG] ts_processor: mean вернул -0.006525000000000001
+2026-12-15 16:18:24,588 [DEBUG] ts_processor: Шаг конвейера: _transform
+2026-12-15 16:18:24,643 [INFO] ts_processor: Результат записан в data\out_analyze.json
+2026-12-15 17:11:50,869 [DEBUG] ts_processor: Вызов min(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x000002689C655D30>,), kwargs={})
+2026-12-15 17:11:50,873 [DEBUG] ts_processor: min вернул -24.99
+2026-12-15 17:11:50,873 [DEBUG] ts_processor: Вызов max(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x000002689C655D30>,), kwargs={})
+2026-12-15 17:11:50,876 [DEBUG] ts_processor: max вернул 25.0
+2026-12-15 17:11:50,876 [DEBUG] ts_processor: Вызов mean(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x000002689C655D30>,), kwargs={})
+2026-12-15 17:11:50,879 [DEBUG] ts_processor: mean вернул -0.006525000000000001
+2026-12-15 17:11:50,879 [DEBUG] ts_processor: Шаг конвейера: _transform
+2026-12-15 17:11:50,911 [INFO] ts_processor: Результат записан в data\out_analyze.json
+2026-12-15 17:22:13,699 [DEBUG] ts_processor: Вызов min(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x000001BDF70C9E80>,), kwargs={})
+2026-12-15 17:22:13,700 [DEBUG] ts_processor: min вернул -20.0
+2026-12-15 17:22:13,700 [DEBUG] ts_processor: Вызов max(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x000001BDF70C9E80>,), kwargs={})
+2026-12-15 17:22:13,700 [DEBUG] ts_processor: max вернул 14.22
+2026-12-15 17:22:13,700 [DEBUG] ts_processor: Вызов mean(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x000001BDF70C9E80>,), kwargs={})
+2026-12-15 17:22:13,701 [DEBUG] ts_processor: mean вернул -6.236
+2026-12-15 17:22:13,702 [INFO] ts_processor: Результат записан в data\out_stats.json
+2026-12-15 17:23:36,150 [DEBUG] ts_processor: Шаг конвейера: filter
+2026-12-15 17:23:36,151 [DEBUG] ts_processor: Шаг конвейера: _filter
+2026-12-15 17:23:36,152 [DEBUG] ts_processor: Шаг конвейера: _convert
+2026-12-15 17:23:36,153 [INFO] ts_processor: Результат записан в data\out_process.json
+2026-12-15 17:24:21,838 [DEBUG] ts_processor: Вызов min(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x00000246D5379E80>,), kwargs={})
+2026-12-15 17:24:21,839 [DEBUG] ts_processor: min вернул -20.0
+2026-12-15 17:24:21,839 [DEBUG] ts_processor: Вызов max(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x00000246D5379E80>,), kwargs={})
+2026-12-15 17:24:21,839 [DEBUG] ts_processor: max вернул 14.22
+2026-12-15 17:24:21,839 [DEBUG] ts_processor: Вызов mean(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x00000246D5379E80>,), kwargs={})
+2026-12-15 17:24:21,840 [DEBUG] ts_processor: mean вернул -6.236
+2026-12-15 17:24:21,840 [DEBUG] ts_processor: Шаг конвейера: _transform
+2026-12-15 17:24:21,841 [INFO] ts_processor: Результат записан в data\out_analyze.json
+2026-12-15 17:24:46,703 [DEBUG] ts_processor: Вызов min(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x000001ED547F9E80>,), kwargs={})
+2026-12-15 17:24:46,704 [DEBUG] ts_processor: min вернул -20.0
+2026-12-15 17:24:46,705 [DEBUG] ts_processor: Вызов max(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x000001ED547F9E80>,), kwargs={})
+2026-12-15 17:24:46,706 [DEBUG] ts_processor: max вернул 14.22
+2026-12-15 17:24:46,706 [DEBUG] ts_processor: Вызов mean(args=(<src.ts_processor.analyzers.analyzer.TemperatureSeries object at 0x000001ED547F9E80>,), kwargs={})
+2026-12-15 17:24:46,707 [DEBUG] ts_processor: mean вернул -6.236
+2026-12-15 17:24:46,709 [INFO] ts_processor: Результат записан в data\out_analyze.json

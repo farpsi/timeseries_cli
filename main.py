@@ -43,6 +43,16 @@ def main(argv: list[str] | None = None) -> int:
         logger.error("Ошибка чтения данных: %s", e)
         return 2
 
+    for p in data:
+        if "timestamp" not in p or "temperature" not in p:
+            raise ValueError("missing 'timestamp' or 'temperature'")
+
+    try:
+        out_path.write_text(json.dumps(result, indent-2, ensure_ascii=False), encoding="utf-8")
+    except OSError as e:
+        logger.error("Ошибка записи в %s: %s", out_path, e)
+        return 3
+
     if len(series) == 0:
         logger.error("Пустой входной файл")
         return 2

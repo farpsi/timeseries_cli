@@ -1,0 +1,7 @@
+Длина ряда: 5000 точек, окно среднего: 50
+------------------------------------------------------------
+moving_average (окно 50)                 20.419 ms/вызов
+threshold_filter [-10, 10]                0.337 ms/вызов
+unit_converter -> fahrenheit              3.809 ms/вызов
+stats (min/max/mean)                      0.288 ms/вызов
+Pipeline: filter + moving_avg             8.470 ms/вызов

@@ -1,7 +1,10 @@
+"""Настройка логирования для пакета ts_processor"""
+
 import logging
 from pathlib import Path
 
 def setup_logging(log_file: str = "data/app.log", verbose: bool = False) -> logging.Logger:
+    """ Настраивает логгер с выводом в консоль и файл"""
     Path(log_file).parent.mkdir(parents=True, exist_ok = True)
     level = logging.DEBUG if verbose else logging.INFO
 

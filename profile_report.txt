@@ -1,0 +1,20 @@
+Tue Dec 15 16:06:42 2026    profile.stats
+
+         41202 function calls (40236 primitive calls) in 0.091 seconds
+
+   Ordered by: cumulative time
+   List reduced from 870 to 10 due to restriction <10>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+     46/1    0.009    0.000    0.091    0.091 {built-in method builtins.exec}
+        1    0.000    0.000    0.091    0.091 main.py:1(<module>)
+     60/5    0.000    0.000    0.083    0.017 <frozen importlib._bootstrap>:1360(_find_and_load)
+     60/5    0.000    0.000    0.083    0.017 <frozen importlib._bootstrap>:1308(_find_and_load_unlocked)
+     50/6    0.000    0.000    0.078    0.013 <frozen importlib._bootstrap>:914(_load_unlocked)
+     39/5    0.000    0.000    0.078    0.016 <frozen importlib._bootstrap_external>:753(exec_module)
+   131/11    0.000    0.000    0.075    0.007 <frozen importlib._bootstrap>:483(_call_with_frames_removed)
+        1    0.000    0.000    0.047    0.047 C:\Users\Алёна\OneDrive\Desktop\timeseries_cli\src\ts_processor\__init__.py:1(<module>)
+        1    0.000    0.000    0.033    0.033 C:\Users\Алёна\OneDrive\Desktop\timeseries_cli\src\ts_processor\logger.py:1(<module>)
+        1    0.000    0.000    0.032    0.032 C:\Users\Алёна\AppData\Local\Python\pythoncore-3.14-64\Lib\logging\__init__.py:1(<module>)
+
+
