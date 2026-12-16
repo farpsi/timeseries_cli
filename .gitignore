@@ -5,4 +5,6 @@ data/app.log
 data/output.json
 htmlcov/
 .coverage
-.pytest_cache/
+.pytest_cache/*.stats
+bench_before.txt
+bench_after.txt
